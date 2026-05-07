@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "eos-mcp-server"
+version = "0.1.0"
+description = "MCP server for ETC Eos lighting console control with comprehensive show data analysis"
+authors = ["Paul Toben"]
+readme = "README.md"
+packages = [{include = "eos_mcp", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastmcp = "^0.2.0"
+python-osc = "^1.9.0"
+python-dotenv = "^1.0.0"
+pydantic = "^2.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+pytest-asyncio = "^0.21.0"
+black = "^23.0.0"
+mypy = "^1.5.0"
+
+[tool.poetry.scripts]
+eos-mcp-server = "eos_mcp.server:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

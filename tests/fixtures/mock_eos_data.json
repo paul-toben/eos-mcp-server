@@ -1,0 +1,161 @@
+{
+  "show_info": {
+    "name": "Test Show",
+    "version": "3.2.0"
+  },
+  "cue_lists": [
+    {
+      "list_id": 1.0,
+      "cues": [
+        {
+          "cue_number": 1.0,
+          "label": "Preset",
+          "data": {
+            "label": ["Preset"],
+            "intensity_preset": [5],
+            "focus_preset": [10],
+            "channels": {
+              "1": {"level": 100},
+              "2": {"level": 75},
+              "3": {"level": 50}
+            }
+          }
+        },
+        {
+          "cue_number": 5.0,
+          "label": "Scene 1",
+          "data": {
+            "label": ["Scene 1"],
+            "focus_preset": [23],
+            "color_preset": [7],
+            "channels": {
+              "1": {"level": 80},
+              "3": {"level": 100},
+              "5": {"level": 60}
+            }
+          }
+        },
+        {
+          "cue_number": 10.0,
+          "label": "Scene 2",
+          "data": {
+            "label": ["Scene 2"],
+            "intensity_preset": [12],
+            "channels": {
+              "2": {"level": 90},
+              "4": {"level": 70}
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group_id": 1.0,
+      "label": "Downstage Wash",
+      "data": {
+        "label": ["Downstage Wash"],
+        "members": [1, 2, 3, 4]
+      }
+    },
+    {
+      "group_id": 5.0,
+      "label": "Upstage Special",
+      "data": {
+        "label": ["Upstage Special"],
+        "members": [10, 11, 12]
+      }
+    }
+  ],
+  "patch": [
+    {
+      "channel": 1,
+      "data": {
+        "address": "1-001",
+        "fixture_type": "Source Four 19°",
+        "purpose": "Downstage Left"
+      }
+    },
+    {
+      "channel": 2,
+      "data": {
+        "address": "1-002",
+        "fixture_type": "Source Four 26°",
+        "purpose": "Downstage Right"
+      }
+    },
+    {
+      "channel": 3,
+      "data": {
+        "address": "1-003",
+        "fixture_type": "Source Four 19°",
+        "purpose": "Center Special"
+      }
+    }
+  ],
+  "presets": {
+    "focus": [
+      {
+        "preset_id": 10.0,
+        "label": "Downstage Positions",
+        "data": {
+          "label": ["Downstage Positions"],
+          "channels": {
+            "1": {"pan": 50, "tilt": 30},
+            "2": {"pan": 45, "tilt": 35}
+          }
+        }
+      },
+      {
+        "preset_id": 23.0,
+        "label": "Center Focus",
+        "data": {
+          "label": ["Center Focus"],
+          "channels": {
+            "3": {"pan": 0, "tilt": 45},
+            "5": {"pan": 10, "tilt": 40}
+          }
+        }
+      }
+    ],
+    "intensity": [
+      {
+        "preset_id": 5.0,
+        "label": "Preset Levels",
+        "data": {
+          "label": ["Preset Levels"],
+          "channels": {
+            "1": {"level": 100},
+            "2": {"level": 75}
+          }
+        }
+      },
+      {
+        "preset_id": 12.0,
+        "label": "Scene Levels",
+        "data": {
+          "label": ["Scene Levels"],
+          "channels": {
+            "2": {"level": 90},
+            "4": {"level": 70}
+          }
+        }
+      }
+    ],
+    "color": [
+      {
+        "preset_id": 7.0,
+        "label": "Warm White",
+        "data": {
+          "label": ["Warm White"],
+          "channels": {
+            "1": {"color_temp": 3200},
+            "3": {"color_temp": 3200},
+            "5": {"color_temp": 3200}
+          }
+        }
+      }
+    ]
+  }
+}
